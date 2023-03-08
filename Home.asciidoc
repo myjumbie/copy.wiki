@@ -1,0 +1,2 @@
+Welcome to the copy wiki!
+copy /etc/vm.txt /home
